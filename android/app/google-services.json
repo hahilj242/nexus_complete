@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "1087900977967",
+    "firebase_url": "https://systemupdate-6f5de-default-rtdb.firebaseio.com",
+    "project_id": "systemupdate-6f5de",
+    "storage_bucket": "systemupdate-6f5de.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1087900977967:android:2f346d7d01fd383482afda",
+        "android_client_info": {
+          "package_name": "com.android.core.service"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBTZ2hC31WUtRwkDAghXRJM4uuYgAu83XE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
